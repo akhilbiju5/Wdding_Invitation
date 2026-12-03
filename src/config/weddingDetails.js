@@ -8,7 +8,8 @@ const weddingDetails = {
   venueName: "Bride’s residence", // "" to hide
   announcement: "We’re getting married",
   intro: "Two families, one celebration. We are beginning our life together and would love to have you with us.",
-  closingMessage: "Your presence and blessings will make our day complete. We look forward to celebrating with you."
+  closingMessage: "Your presence and blessings will make our day complete. We look forward to celebrating with you.",
+  backgroundPhotos: ["/photos/1.jpg", "/photos/2.jpg", "/photos/3.jpg"], // [] to hide
 };
 
 export default weddingDetails;

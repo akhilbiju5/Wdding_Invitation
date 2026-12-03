@@ -37,3 +37,7 @@
 .days{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(4.5rem,24vw,8rem);line-height:1;font-variant-numeric:tabular-nums}
 .hms{display:flex;gap:1.6rem;margin-top:2rem}
 .hms>div{min-width:4.2rem}
+.bg{position:fixed;inset:0;z-index:-1}
+.bg-img{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease}
+.bg-img.on{opacity:1}
+.bg-shade{position:absolute;inset:0;background:var(--bg);opacity:.78}
